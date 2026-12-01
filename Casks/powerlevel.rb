@@ -1,6 +1,6 @@
 cask "powerlevel" do
-  version "0.3.1"
-  sha256 "df8608f2a0b2e6a44436055b91927f9aec3d620ed4edb0234be1a4f1dd460a89"
+  version "0.3.2"
+  sha256 "966d8a9f261c157c0291205dcb82161c186363efcdd46db84cebf8a6dc39a933"
 
   url "https://github.com/Stalin-uchiha7/PowerLevel/releases/download/v#{version}/PowerLevel-#{version}.zip"
   name "Power Level"
